@@ -20,18 +20,18 @@ Click **Watch** to view the generated videos.
 
 | Topic | Watch |
 |---|---|
-| Breadth First Search | [▶ Watch](./sample_videos/Breadth_First_Search.mp4) |
-| Breadth First Search – Adventure | [▶ Watch](./sample_videos/Breadth_First_Search_adventure.mp4) |
+| Breadth First Search and Depth First Search | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search.mp4) |
 | BFS and DFS – Basketball | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_Basketball.mp4) |
 | BFS and DFS – Cooking | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_Cooking.mp4) |
 | BFS and DFS – Cricket | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_Cricket.mp4) |
+| BFS and DFS – Adventure | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_adventure.mp4) |
 | BFS and DFS – Dancing | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_dancing.mp4) |
 | BFS and DFS – History | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_history.mp4) |
 | BFS and DFS – Throwball | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_throwball.mp4) |
 | BFS and DFS – Travelling | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_travelling.mp4) |
 | BFS and DFS – Volleyball | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_volleyball.mp4) |
 | BFS and DFS – Anime | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_watching_anime.mp4) |
-| BFS and DFS – Korean Series | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_korean_series.mp4) |
+| BFS and DFS – Korean Series | [▶ Watch](./sample_videos/Breadth_First_Search_and_Depth_First_Search_watching_korean_series.mp4) |
 | BFS and DFS – Football | [▶ Watch](./sample_videos/Depth_First_Search_and_Breadth_First_Search_football.mp4) |
 | Generative AI Introduction | [▶ Watch](./sample_videos/Generative_AI_Introduction.mp4) |
 | Large Language Models | [▶ Watch](./sample_videos/Large_Language_Models.mp4) |
