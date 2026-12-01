@@ -1,0 +1,51 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Generated Manim output
+media/
+CASES/
+videos/
+
+# Ignore generated videos and archives
+*.mp4
+*.mov
+*.zip
+
+# Keep curated sample videos
+!sample_videos/
+!sample_videos/*.mp4
+
+# Secrets and API configuration
+.env
+.env.*
+!.env.example
+*.key
+api_config.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.cache/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
